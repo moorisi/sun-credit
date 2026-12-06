@@ -5,6 +5,8 @@
 [![GenVM checks](https://github.com/moorisi/sun-credit/actions/workflows/checks.yml/badge.svg)](https://github.com/moorisi/sun-credit/actions/workflows/checks.yml)
 [Contract](contracts/sun_credit.py) · [Direct tests](tests/direct) · [Submission](SUBMISSION.md)
 
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0x6029Bf1eaC391e7Ea5D9fE95C74fBa4DD085Fd0a) · [Proof journal](proofs/studionet.json) · [Hosted deployment](https://github.com/moorisi/sun-credit/actions/runs/47665455720)
+
 A network of geographic sites can use the same source-backed daylight schedule to allocate coverage credit and inspect redundancy. SunCredit gives each site its exact average marginal contribution across all joining orders. Callers can then remove any subset and see how the same day's coverage and allocation change.
 
 ```mermaid
@@ -48,6 +50,11 @@ Helsinki, Lisbon, and New York on June 21, 2024 cover **1,417 minutes**. The onl
 
 Removing New York loses 266 minutes. Removing Helsinki and Lisbon together loses 511 minutes. The replay recomputes credit by enumerating the possible orders and checks the stored result and both outage reads.
 
+| Finalized transaction | Agree votes |
+| --- | --- |
+| [Deploy](https://explorer-studio.genlayer.com/tx/0xaf12315b9ac398a2046a7016beac1c3b9578db61eeabe74da224e2b0abd86764) | 3 of 5 |
+| [Record coverage](https://explorer-studio.genlayer.com/tx/0x84f66085007c1e481e4dfc1be4f130d0fdc86d10391e4e4b3268ed24d7667206) | 3 of 5 |
+
 ## Reproduce
 
 ```sh
@@ -58,3 +65,5 @@ python -m pytest tests/direct -q
 npm ci
 npm run preflight
 ```
+
+Run `npm run verify` to compare the deployed source and finalized receipts with independently fetched USNO data and replay both outage reads. [GenVM lint and ten tests](https://github.com/moorisi/sun-credit/actions/runs/47665239084)

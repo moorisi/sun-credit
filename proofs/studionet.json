@@ -1,0 +1,207 @@
+{
+  "network": "studionet",
+  "revision": "ec0cc891a64982a4863db3987c126452f978c0dc",
+  "source_sha256": "aa432f88c165665400e30884ca7c4742b59f598a9bda137f6a5657eaad342eac",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0xEf0E58772F7B45926da96a0CF05F15DE4Ea31f56",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0xaf12315b9ac398a2046a7016beac1c3b9578db61eeabe74da224e2b0abd86764",
+      "hash": "0xaf12315b9ac398a2046a7016beac1c3b9578db61eeabe74da224e2b0abd86764",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "record-daylight-coverage",
+      "sender": "0xDb29fCE63b007e581A803bb725b61a4F646DFeD4",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x84f66085007c1e481e4dfc1be4f130d0fdc86d10391e4e4b3268ed24d7667206",
+      "hash": "0x84f66085007c1e481e4dfc1be4f130d0fdc86d10391e4e4b3268ed24d7667206",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "covered_minutes": 1417,
+        "credit_scale": 840,
+        "credit_units": {
+          "HEL": 497980,
+          "LIS": 287560,
+          "NYC": 404740
+        },
+        "day": "2024-06-21",
+        "exclusive_minutes": {
+          "HEL": 258,
+          "LIS": 0,
+          "NYC": 266
+        },
+        "longest_gap_minutes": 23,
+        "observations": [
+          {
+            "rise": 54,
+            "set": 1190,
+            "site": "HEL"
+          },
+          {
+            "rise": 312,
+            "set": 1205,
+            "site": "LIS"
+          },
+          {
+            "rise": 565,
+            "set": 31,
+            "site": "NYC"
+          }
+        ],
+        "segments": [
+          {
+            "end": 31,
+            "sites": [
+              "NYC"
+            ],
+            "start": 0
+          },
+          {
+            "end": 54,
+            "sites": [],
+            "start": 31
+          },
+          {
+            "end": 312,
+            "sites": [
+              "HEL"
+            ],
+            "start": 54
+          },
+          {
+            "end": 565,
+            "sites": [
+              "HEL",
+              "LIS"
+            ],
+            "start": 312
+          },
+          {
+            "end": 1190,
+            "sites": [
+              "HEL",
+              "LIS",
+              "NYC"
+            ],
+            "start": 565
+          },
+          {
+            "end": 1205,
+            "sites": [
+              "LIS",
+              "NYC"
+            ],
+            "start": 1190
+          },
+          {
+            "end": 1440,
+            "sites": [
+              "NYC"
+            ],
+            "start": 1205
+          }
+        ],
+        "source": "https://aa.usno.navy.mil/api/rstt/oneday"
+      }
+    }
+  ],
+  "contract": "0x6029Bf1eaC391e7Ea5D9fE95C74fBa4DD085Fd0a",
+  "readback": [
+    {
+      "covered_minutes": 1151,
+      "credit_scale": 840,
+      "credit_units": {
+        "HEL": 585480,
+        "LIS": 381360
+      },
+      "exclusive_minutes": {
+        "HEL": 258,
+        "LIS": 15
+      },
+      "longest_gap_minutes": 235,
+      "lost_minutes": 266,
+      "offline": [
+        "NYC"
+      ],
+      "segments": [
+        {
+          "end": 54,
+          "sites": [],
+          "start": 0
+        },
+        {
+          "end": 312,
+          "sites": [
+            "HEL"
+          ],
+          "start": 54
+        },
+        {
+          "end": 1190,
+          "sites": [
+            "HEL",
+            "LIS"
+          ],
+          "start": 312
+        },
+        {
+          "end": 1205,
+          "sites": [
+            "LIS"
+          ],
+          "start": 1190
+        },
+        {
+          "end": 1440,
+          "sites": [],
+          "start": 1205
+        }
+      ]
+    },
+    {
+      "covered_minutes": 906,
+      "credit_scale": 840,
+      "credit_units": {
+        "NYC": 761040
+      },
+      "exclusive_minutes": {
+        "NYC": 906
+      },
+      "longest_gap_minutes": 534,
+      "lost_minutes": 511,
+      "offline": [
+        "HEL",
+        "LIS"
+      ],
+      "segments": [
+        {
+          "end": 31,
+          "sites": [
+            "NYC"
+          ],
+          "start": 0
+        },
+        {
+          "end": 565,
+          "sites": [],
+          "start": 31
+        },
+        {
+          "end": 1440,
+          "sites": [
+            "NYC"
+          ],
+          "start": 565
+        }
+      ]
+    }
+  ]
+}
